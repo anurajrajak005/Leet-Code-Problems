@@ -64,6 +64,7 @@
 | [0414-third-maximum-number](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0912-sort-an-array) |
 | [1089-duplicate-zeros](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1089-duplicate-zeros) |
+| [1122-relative-sort-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1122-relative-sort-array) |
 | [2418-sort-the-people](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2418-sort-the-people) |
 | [3046-split-the-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/3046-split-the-array) |
 ## Binary Search
@@ -86,6 +87,7 @@
 | [0088-merge-sorted-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0088-merge-sorted-array) |
 | [0414-third-maximum-number](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0912-sort-an-array) |
+| [1122-relative-sort-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1122-relative-sort-array) |
 | [2418-sort-the-people](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2418-sort-the-people) |
 ## Math
 |  |
@@ -115,6 +117,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0128-longest-consecutive-sequence) |
+| [1122-relative-sort-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1122-relative-sort-array) |
 | [2418-sort-the-people](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2418-sort-the-people) |
 | [3046-split-the-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/3046-split-the-array) |
 ## Counting
@@ -145,6 +148,7 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0912-sort-an-array) |
+| [1122-relative-sort-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1122-relative-sort-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -162,4 +166,12 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0128-longest-consecutive-sequence) |
+## Quicksort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1122-relative-sort-array) |
+## Bubble Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
