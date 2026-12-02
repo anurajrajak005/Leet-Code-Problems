@@ -63,6 +63,7 @@
 | [0283-move-zeroes](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0912-sort-an-array) |
+| [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
 | [1089-duplicate-zeros](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1089-duplicate-zeros) |
 | [1122-relative-sort-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1122-relative-sort-array) |
 | [2418-sort-the-people](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2418-sort-the-people) |
@@ -94,6 +95,7 @@
 | ------- |
 | [0069-sqrtx](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0189-rotate-array) |
+| [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
 | [2409-count-days-spent-together](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2409-count-days-spent-together) |
 ## Newton's Method
 |  |
@@ -128,6 +130,7 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0912-sort-an-array) |
+| [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
