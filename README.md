@@ -54,6 +54,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/anurajrajak005/SQL-leet-code/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/anurajrajak005/SQL-leet-code/tree/master/0035-search-insert-position) |
 | [0055-jump-game](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0055-jump-game) |
 | [0088-merge-sorted-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0088-merge-sorted-array) |
@@ -77,6 +78,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/anurajrajak005/SQL-leet-code/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0283-move-zeroes) |
