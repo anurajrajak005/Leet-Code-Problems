@@ -77,6 +77,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/anurajrajak005/SQL-leet-code/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0088-merge-sorted-array) |
@@ -106,6 +107,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0055-jump-game](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0055-jump-game) |
 ## Greedy
 |  |
@@ -114,6 +116,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0005-longest-palindromic-substring) |
 | [1507-reformat-date](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1507-reformat-date) |
 | [2409-count-days-spent-together](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2418-sort-the-people) |
@@ -179,4 +182,8 @@
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1122-relative-sort-array) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
