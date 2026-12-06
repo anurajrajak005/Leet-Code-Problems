@@ -97,6 +97,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0007-reverse-integer) |
 | [0069-sqrtx](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0189-rotate-array) |
 | [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
