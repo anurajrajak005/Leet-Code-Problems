@@ -99,6 +99,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0189-rotate-array) |
 | [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
@@ -123,6 +124,7 @@
 | [0005-longest-palindromic-substring](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0013-roman-to-integer) |
 | [1507-reformat-date](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1507-reformat-date) |
 | [2409-count-days-spent-together](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2418-sort-the-people) |
@@ -130,6 +132,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [1122-relative-sort-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1122-relative-sort-array) |
 | [2418-sort-the-people](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2418-sort-the-people) |
