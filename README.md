@@ -58,6 +58,7 @@
 | [0035-search-insert-position](https://github.com/anurajrajak005/SQL-leet-code/tree/master/0035-search-insert-position) |
 | [0055-jump-game](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0055-jump-game) |
 | [0088-merge-sorted-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0189-rotate-array) |
@@ -113,6 +114,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0055-jump-game](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0055-jump-game) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0198-house-robber) |
 ## Greedy
 |  |
