@@ -128,6 +128,7 @@
 | [0008-string-to-integer-atoi](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0013-roman-to-integer) |
+| [0058-length-of-last-word](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0058-length-of-last-word) |
 | [0500-keyboard-row](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0500-keyboard-row) |
 | [1507-reformat-date](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1507-reformat-date) |
 | [2409-count-days-spent-together](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2409-count-days-spent-together) |
