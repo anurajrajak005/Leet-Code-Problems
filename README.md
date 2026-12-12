@@ -103,6 +103,7 @@
 | [0007-reverse-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0029-divide-two-integers) |
 | [0069-sqrtx](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0189-rotate-array) |
 | [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
@@ -177,6 +178,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0136-single-number) |
 | [3133-minimum-array-end](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/3133-minimum-array-end) |
 ## Linked List
