@@ -105,6 +105,7 @@
 | [0013-roman-to-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0043-multiply-strings) |
+| [0050-powx-n](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0189-rotate-array) |
 | [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
@@ -191,6 +192,7 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0050-powx-n) |
 ## Union-Find
 |  |
 | ------- |
