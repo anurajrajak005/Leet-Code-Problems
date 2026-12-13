@@ -104,6 +104,7 @@
 | [0012-integer-to-roman](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0189-rotate-array) |
 | [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
@@ -130,6 +131,7 @@
 | [0008-string-to-integer-atoi](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0058-length-of-last-word) |
 | [0500-keyboard-row](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0500-keyboard-row) |
 | [1507-reformat-date](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1507-reformat-date) |
@@ -205,4 +207,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0005-longest-palindromic-substring) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
