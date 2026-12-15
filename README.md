@@ -155,6 +155,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0190-reverse-bits) |
 | [0912-sort-an-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0912-sort-an-array) |
 | [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
 ## Heap (Priority Queue)
@@ -183,6 +184,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0136-single-number) |
+| [0190-reverse-bits](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0190-reverse-bits) |
 | [3133-minimum-array-end](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/3133-minimum-array-end) |
 ## Linked List
 |  |
