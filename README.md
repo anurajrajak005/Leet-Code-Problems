@@ -16,6 +16,7 @@
 | [0185-department-top-three-salaries](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0185-department-top-three-salaries) |
 | [0196-delete-duplicate-emails](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/anurajrajak005/SQL-leet-code/tree/master/0197-rising-temperature) |
+| [0262-trips-and-users](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0262-trips-and-users) |
 | [0511-game-play-analysis-i](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0511-game-play-analysis-i) |
 | [0550-game-play-analysis-iv](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0550-game-play-analysis-iv) |
 | [0577-employee-bonus](https://github.com/anurajrajak005/SQL-leet-code/tree/master/0577-employee-bonus) |
