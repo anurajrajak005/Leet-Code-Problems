@@ -117,6 +117,7 @@
 | [0189-rotate-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0189-rotate-array) |
 | [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
 | [2409-count-days-spent-together](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2409-count-days-spent-together) |
+| [2485-find-the-pivot-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2485-find-the-pivot-integer) |
 ## Newton's Method
 |  |
 | ------- |
@@ -234,4 +235,8 @@
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0700-search-in-a-binary-search-tree) |
+## Prefix Sum
+|  |
+| ------- |
+| [2485-find-the-pivot-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2485-find-the-pivot-integer) |
 <!---LeetCode Topics End-->
