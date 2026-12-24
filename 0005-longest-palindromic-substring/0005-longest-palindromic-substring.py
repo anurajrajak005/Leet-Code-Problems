@@ -12,8 +12,8 @@ class Solution:
             return right - left - 1
         
         for i in range(len(s)):
-            len1 = expand(i, i)       # Odd-length palindromes
-            len2 = expand(i, i + 1)   # Even-length palindromes
+            len1 = expand(i, i)       
+            len2 = expand(i, i + 1)   
             max_len = max(len1, len2)
             
             if max_len > end - start:
