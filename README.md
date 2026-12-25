@@ -121,6 +121,7 @@
 | [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
 | [2409-count-days-spent-together](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2409-count-days-spent-together) |
 | [2485-find-the-pivot-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2485-find-the-pivot-integer) |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Newton's Method
 |  |
 | ------- |
@@ -136,6 +137,7 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0055-jump-game) |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## String
 |  |
 | ------- |
@@ -249,4 +251,8 @@
 |  |
 | ------- |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+## Number Theory
+|  |
+| ------- |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 <!---LeetCode Topics End-->
