@@ -78,6 +78,7 @@
 | [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
 | [1089-duplicate-zeros](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1089-duplicate-zeros) |
 | [1122-relative-sort-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1122-relative-sort-array) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2418-sort-the-people](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2418-sort-the-people) |
 | [3046-split-the-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/3046-split-the-array) |
 ## Binary Search
@@ -103,6 +104,7 @@
 | [0414-third-maximum-number](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0912-sort-an-array) |
 | [1122-relative-sort-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1122-relative-sort-array) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2418-sort-the-people](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2418-sort-the-people) |
 ## Math
 |  |
@@ -145,6 +147,7 @@
 | [0058-length-of-last-word](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0058-length-of-last-word) |
 | [0500-keyboard-row](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0500-keyboard-row) |
 | [1507-reformat-date](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1507-reformat-date) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2409-count-days-spent-together](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2418-sort-the-people) |
 ## Hash Table
@@ -167,10 +170,12 @@
 | [0190-reverse-bits](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0190-reverse-bits) |
 | [0912-sort-an-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0912-sort-an-array) |
 | [0932-beautiful-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0932-beautiful-array) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0912-sort-an-array) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Merge Sort
 |  |
 | ------- |
@@ -240,4 +245,8 @@
 |  |
 | ------- |
 | [2485-find-the-pivot-integer](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/2485-find-the-pivot-integer) |
+## Quickselect
+|  |
+| ------- |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 <!---LeetCode Topics End-->
