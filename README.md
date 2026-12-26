@@ -46,6 +46,7 @@
 | [1327-list-the-products-ordered-in-a-period](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1341-movie-rating](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1341-movie-rating) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/anurajrajak005/SQL-leet-code/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1393-capital-gainloss](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1393-capital-gainloss) |
 | [1484-group-sold-products-by-the-date](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1484-group-sold-products-by-the-date) |
 | [1527-patients-with-a-condition](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1527-patients-with-a-condition) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/anurajrajak005/SQL-leet-code/tree/master/1633-percentage-of-users-attended-a-contest) |
