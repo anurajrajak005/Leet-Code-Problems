@@ -263,4 +263,8 @@
 |  |
 | ------- |
 | [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
