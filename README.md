@@ -92,6 +92,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/anurajrajak005/SQL-leet-code/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0278-first-bad-version) |
 ## Two Pointers
 |  |
 | ------- |
@@ -267,4 +268,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anurajrajak005/Leet-Code-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
